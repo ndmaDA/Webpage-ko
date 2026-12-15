@@ -9,6 +9,7 @@
         background: linear-gradient(135deg, #172b24, #527339);
         color: black;
         min-height: 100vh;
+        cursor: url("https://file.garden/atS4jq2clxCxg3wa/Treecko.cur"), pointer;
     }
 
     p {
@@ -254,6 +255,11 @@
 
     .profile-card h2 {
         font-size: 27px;
+        margin: 10px 0;
+    }
+
+    .profile-card h4 {
+        font-size: 25px;
         margin: 10px 0;
     }
 
