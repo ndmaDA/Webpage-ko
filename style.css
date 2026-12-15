@@ -1,0 +1,362 @@
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        font-family: "Times New Roman", serif;
+        background: linear-gradient(135deg, #172b24, #527339);
+        color: black;
+        min-height: 100vh;
+    }
+
+    p {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    line-height: 1.4;
+    }
+
+    #home {
+        display: flex;
+    }
+
+
+    /* nav bar */
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 18px 40px;
+        background: #203b2b;
+        border-bottom: 3px solid #acde6a;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    nav h2 {
+        margin: 0;
+        color: #acde6a;
+        font-size: 28px;
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 10px;
+    }
+
+
+    /* pages */
+    .page {
+        min-height: 85vh;
+        padding: 40px 20px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    #secondPage,
+    #about,
+    #hobbies,
+    #goals,
+    #achievements {
+        display: none;
+    }
+
+
+    /* headings */
+    h1 {
+        font-size: 48px;
+        color: #acde6a;
+        margin-bottom: 15px;
+    }
+
+    h2 {
+        margin-top: 0;
+    }
+
+    .subtitle {
+        color: beige;
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    /* music*/
+    #musicBtn {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        padding: 12px 18px;
+        border: none;
+        border-radius: 50%;
+        background-color: #2e8b57;
+        color: white;
+        font-size: 18px;
+        cursor: pointer;
+        z-index: 9999;
+    }
+        
+    /* buttons */
+    button {
+        padding: 11px 24px;
+        background: #acde6a;
+        color: #172b24;
+        border: 2px solid #203b2b;
+        border-radius: 8px;
+        font-family: inherit;
+        font-size: 17px;
+        cursor: auto;
+        transition: 0.3s ease;
+    }
+
+    button:hover {
+        background: beige;
+        transform: translateY(-3px);
+        box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+    }
+
+
+    /* home page */
+    .home-content {
+        max-width: 800px;
+        width: 100%;
+        padding: 35px;
+        background: rgba(32, 59, 43, 0.75);
+        border: 2px solid #acde6a;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    }
+
+    .home-content p {
+        color: beige;
+        font-size: 20px;
+        margin: 20px 0;
+        line-height: 1;
+    }
+
+    .home-image {
+        width: 100%;
+        max-width: 500px;
+        height: 260px;
+        object-fit: cover;
+        border-radius: 15px;
+        border: 3px solid #acde6a;
+    }
+
+
+    /* content boxx */
+    .box-container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+        width: 90%;
+        max-width: 850px;
+        margin: 30px auto;
+    }
+
+
+    .box {
+        min-height: 230px;
+        height: auto;
+        padding: 30px 20px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        background: #acde6a;
+        color: #172b24;
+        border: 3px solid #203b2b;
+        border-radius: 18px;
+
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+        transition: 0.3s ease;
+
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+    }
+
+
+    .box:hover {
+        transform: translateY(-7px);
+        background: beige;
+    }
+
+    .box h2 {
+        font-size: 26px;
+        margin-bottom: 12px;
+    }
+
+    .box p {
+        font-size: 18px;
+        margin-bottom: 20px;
+        line-height: 1;
+    }
+
+    .box button {
+        background: #527339;
+        color: white;
+        border-color: #203b2b;
+    }
+
+
+    .profile-card {
+        width: 90%;
+        max-width: 450px;
+        padding: 35px 25px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        background: #acde6a;
+        color: #172b24;
+        border: 3px solid #203b2b;
+        border-radius: 20px;
+
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        transition: 0.3s ease;
+    }
+
+    .profile-card h1 {
+        color: #172b24;
+        font-size: 38px;
+        margin-top: 0;
+    }
+
+
+
+    .profile-picture-container {
+        width: 210px;
+        height: 210px;
+        padding: 5px;
+
+        border-radius: 50%;
+        background: #203b2b;
+        border: 3px solid #527339;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        margin: 15px 0 20px;
+        overflow: hidden;
+    }
+
+    .profile-picture {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 50%;
+    }
+
+    .profile-card h2 {
+        font-size: 27px;
+        margin: 10px 0;
+    }
+
+    .profile-card p {
+    font-size: 18px;
+    margin: 5px 0;
+    line-height: 1;
+    }
+
+
+@media (max-width: 650px) {
+
+    /* nav */
+    nav {
+        padding: 15px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav h2 {
+        font-size: 24px;
+    }
+
+    nav button {
+        padding: 9px 15px;
+        font-size: 15px;
+    }
+
+    /* headings */
+    h1 {
+        font-size: 32px;
+    }
+
+    /* page spacing */
+    .page {
+        padding: 25px 12px;
+        min-height: 85vh;
+        height: auto;
+    }
+
+    /* container */
+    .box-container {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+        width: 100%;
+        max-width: 400px;
+        margin: 20px auto;
+        padding: 0 10px;
+    }
+
+    /* each boxes */
+    .box {
+        width: 100%;
+        min-height: 180px;
+        padding: 25px 15px;
+    }
+
+    .box h2 {
+        font-size: 23px;
+    }
+
+    .box p {
+        font-size: 16px;
+    }
+
+    .box button {
+        width: 100%;
+        max-width: 200px;
+    }
+
+    /* home page */
+    .home-content {
+        padding: 15px;
+    }
+
+    .home-image {
+        height: 200px;
+    }
+
+    .home-content p {
+        font-size: 17px;
+    }
+
+    /* profile */
+    .profile-card {
+        width: 100%;
+        max-width: 400px;
+        padding: 25px 15px;
+    }
+
+    .profile-picture-container {
+        width: 180px;
+        height: 180px;
+    }
+
+    .profile-card h2 {
+        font-size: 23px;
+    }
+
+    /* music */
+    #musicBtn {
+        bottom: 15px;
+        right: 15px;
+    }
+}

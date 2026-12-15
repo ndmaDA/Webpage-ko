@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>My Website</title>
+</head>
+
+<body>
+
+    <nav>
+        <h2>My Webpage</h2>
+
+        <div class="nav-links">
+            <button onclick="showPage('home')">Home</button>
+            <button onclick="showPage('secondPage')">About</button>
+        </div>
+    </nav>
+
+    <!-- home -->
+    <section id="home" class="page">
+        <div class="home-content">
+            <h1>Welcome to My Webpage</h1>
+
+            <img
+                src="https://file.garden/atS4jq2clxCxg3wa/treecko_background_image.jpg" alt="Treecko background"
+                class="home-image"
+            >
+
+            <p>This is my homepage for SDF 101.</p>
+
+            <button onclick="showPage('secondPage')">
+                NEXT →
+            </button>
+        </div>
+    </section>
+
+        <!--looping bg music pkmn -->
+    <audio id="bgMusic" loop>
+        <source src="https://file.garden/atS4jq2clxCxg3wa/Pallet_Town.mp3">
+    </audio>
+
+    <button id="musicBtn" onclick="toggleMusic()">❚❚</button>
+
+    <!-- next page -->
+    <section id="secondPage" class="page">
+        <h1>Explore My Webpage</h1>
+
+        <p class="subtitle">Get to know more about me!</p>
+
+        <div class="box-container">
+
+            <div class="box">
+                <h2>About Me</h2>
+                <p>Learn more about me.</p>
+
+                <button onclick="showPage('about')">
+                    Open →
+                </button>
+            </div>
+
+            <div class="box">
+                <h2>My Hobbies</h2>
+                <p>Discover my interests and hobbies.</p>
+
+                <button onclick="showPage('hobbies')">
+                    Open →
+                </button>
+            </div>
+
+            <div class="box">
+                <h2>My Goals</h2>
+                <p>See what I hope to achieve in the future.</p>
+
+                <button onclick="showPage('goals')">
+                    Open →
+                </button>
+            </div>
+
+            <div class="box">
+                <h2>My Achievements</h2>
+                <p>See what I have achieved.</p>
+
+                <button onclick="showPage('achievements')">
+                    Open →
+                </button>
+            </div>
+
+        </div>
+
+        <button onclick="showPage('home')">
+            ← Back Home
+        </button>
+    </section>
+
+
+    
+    <section id="about" class="page">
+        <div class="profile-card">
+
+            <h1>About Me</h1>
+
+            <div class="profile-picture-container">
+                <img
+                    src="https://file.garden/atS4jq2clxCxg3wa/Profile%20Pic.jpg"
+                    alt="My Profile Picture"
+                    class="profile-picture"
+                >
+            </div>
+
+            <h2>Nash David Arcenal</h2>
+            <p>Male</p>
+            <p>I am 19 years old.</p>
+            <p>Hardworking.</p>
+            <p>Email: nasharcenal9@gmail.com</p>
+            <p>Facebook: Arcenal Nash</p>
+
+            <button onclick="showPage('secondPage')">
+                ← Back
+            </button>
+
+        </div>
+    </section>
+
+
+    
+    <section id="hobbies" class="page">
+        <div class="box">
+            <h1>My Hobbies</h1>
+            <p>Gaming and Sleeping.</p>
+            <p>Watching animes & Reading manhwas</p>
+
+            <button onclick="showPage('secondPage')">
+                ← Back
+            </button>
+        </div>
+    </section>
+
+
+    
+    <section id="achievements" class="page">
+        <div class="box">
+            <h1>My Achievements</h1>
+            <p>8 Hours of Sleep.</p>
+            <p>Graduated Highschool.</p>
+
+            <button onclick="showPage('secondPage')">
+                ← Back
+            </button>
+        </div>
+    </section>
+
+
+    <section id="goals" class="page">
+        <div class="box">
+            <h1>My Goals</h1>
+            <p>To be financially stable.</p>
+            <p>To achieve my dreams. </p>
+
+            <button onclick="showPage('secondPage')">
+                ← Back
+            </button>
+        </div>
+    </section>
+
+
+    <!-- javascriptt -->
+    <script>
+        function showPage(pageId) {
+            const pages = document.querySelectorAll(".page");
+
+            pages.forEach(function(page) {
+                page.style.display = "none";
+            });
+
+            const selectedPage = document.getElementById(pageId);
+
+            if (selectedPage) {
+                selectedPage.style.display = "flex";
+            }
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        }
+
+        const bgMusic = document.getElementById("bgMusic");
+    const musicBtn = document.getElementById("musicBtn");
+
+    // Set music volume
+    bgMusic.volume = 0.2;
+
+    // Play music after first click
+    document.addEventListener("click", function() {
+        bgMusic.play().then(() => {
+            musicBtn.innerHTML = "❚❚";
+        }).catch(error => {
+            console.log(error);
+        });
+    }, { once: true });
+
+    // Play and Pause
+    function toggleMusic() {
+        if (bgMusic.paused) {
+            bgMusic.play();
+            musicBtn.innerHTML = "❚❚";
+        } else {
+            bgMusic.pause();
+            musicBtn.innerHTML = "▶";
+        }
+    }
+    </script>
+
+</body>
+</html>
