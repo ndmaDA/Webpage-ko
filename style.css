@@ -57,7 +57,7 @@
 
     #secondPage,
     #about,
-    #hobbies,
+    #skills,
     #goals,
     #achievements {
         display: none;
@@ -170,7 +170,7 @@
         border: 3px solid #203b2b;
         border-radius: 18px;
 
-        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+        box-shadow: 0 8px 18px rgba(42, 201, 24, 0.2);
         transition: 0.3s ease;
 
         overflow-wrap: break-word;
